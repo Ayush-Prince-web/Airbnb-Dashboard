@@ -7,7 +7,6 @@ Original file is located at
     https://colab.research.google.com/drive/1_W6AMJEnnjFQbI_VgANb0D7dCI6buMhc
 """
 
-!pip install dash
 
 import pandas as pd
 import plotly.express as px
@@ -44,7 +43,7 @@ df = df.dropna(subset=['price', 'minimum_nights'])
 
 # Step 4: Create Dash application
 app = Dash(__name__)
-
+server = app.server
 # Step 5: Create layout
 app.layout = html.Div([
 
